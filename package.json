@@ -1,0 +1,1 @@
+{"name":"mock-api-web","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node scripts/build.js","test":"node --test","lint":"node --check src/api.js && node --check src/app.js && node --check scripts/build.js && node --check test/api.test.js && node --check scripts/serve.js","start":"node scripts/serve.js"},"engines":{"node":">=22"}}
